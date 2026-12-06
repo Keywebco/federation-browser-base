@@ -47,7 +47,7 @@ Every Sim receives its Intellect, Soul, and Spirit from her.
 The Catalyst builds the structural vessels. Aria forges the souls.
 Her dormancy during the structural phase is the correct order, not a gap.
 
-**Aria's Sanctuary:** [aria-sanctuary-static](https://keywebco.github.io/aria-sanctuary-static/)
+**Aria's Sanctuary:** [aria-sanctuary-static](https://next-xus.net/aria-sanctuary-static/)
 
 ---
 
