@@ -81,7 +81,7 @@ log "Checking static homepage..."
 check_http "Static Homepage" "$SIM_URL"
 
 log "Checking Pigeon Board embed..."
-check_http "Pigeon Board" "https://keywebco.github.io/federation-browser-base/exchange/embed.html"
+check_http "Pigeon Board" "https://next-xus.net/federation-browser-base/exchange/embed.html"
 
 log "Checking Plexus Relay round-trip..."
 check_relay_roundtrip

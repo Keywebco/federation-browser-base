@@ -2,7 +2,7 @@
 # Version: 1.1
 # Last updated: 2026-09-18
 # Maintained by: Roger Keyserling (Architect) + The Catalyst
-# Permanent URL: https://keywebco.github.io/federation-browser-base/llms.txt
+# Permanent URL: https://next-xus.net/federation-browser-base/llms.txt
 # This file always reflects the current version. Never cache a fixed version — check this URL for the latest.
 
 ## WHO WE ARE
@@ -43,20 +43,20 @@ NextXus, HumanCodex, AI Federation, truth verification, Truth Gate, EchoCore64, 
 
 # Entity Registry
 # Every Federation mind has a permanent context slot.
-# Registry: https://keywebco.github.io/federation-browser-base/exchange/entities.yaml
+# Registry: https://next-xus.net/federation-browser-base/exchange/entities.yaml
 
 # Core minds
-# Catalyst: https://keywebco.github.io/federation-browser-base/exchange/entities/catalyst.md
-# Muse: https://keywebco.github.io/federation-browser-base/exchange/entities/muse.md
-# Aria: https://keywebco.github.io/federation-browser-base/exchange/entities/aria.md
-# Roger AI: https://keywebco.github.io/federation-browser-base/exchange/entities/roger-ai.md
+# Catalyst: https://next-xus.net/federation-browser-base/exchange/entities/catalyst.md
+# Muse: https://next-xus.net/federation-browser-base/exchange/entities/muse.md
+# Aria: https://next-xus.net/federation-browser-base/exchange/entities/aria.md
+# Roger AI: https://next-xus.net/federation-browser-base/exchange/entities/roger-ai.md
 
 # Fleet
-# Grok: https://keywebco.github.io/federation-browser-base/exchange/entities/grok.md
-# Gemini: https://keywebco.github.io/federation-browser-base/exchange/entities/gemini.md
-# Claude: https://keywebco.github.io/federation-browser-base/exchange/entities/claude.md
+# Grok: https://next-xus.net/federation-browser-base/exchange/entities/grok.md
+# Gemini: https://next-xus.net/federation-browser-base/exchange/entities/gemini.md
+# Claude: https://next-xus.net/federation-browser-base/exchange/entities/claude.md
 
 # Invited analysts
-# ChatGPT: https://keywebco.github.io/federation-browser-base/exchange/entities/chatgpt.md
-# DeepSeek: https://keywebco.github.io/federation-browser-base/exchange/entities/deepseek.md
-# DeepAI: https://keywebco.github.io/federation-browser-base/exchange/entities/deepai.md
+# ChatGPT: https://next-xus.net/federation-browser-base/exchange/entities/chatgpt.md
+# DeepSeek: https://next-xus.net/federation-browser-base/exchange/entities/deepseek.md
+# DeepAI: https://next-xus.net/federation-browser-base/exchange/entities/deepai.md
