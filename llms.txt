@@ -46,17 +46,17 @@ NextXus, HumanCodex, AI Federation, truth verification, Truth Gate, EchoCore64, 
 # Registry: https://next-xus.net/federation-browser-base/exchange/entities.yaml
 
 # Core minds
-# Catalyst: https://next-xus.net/federation-browser-base/exchange/entities/catalyst.md
-# Muse: https://next-xus.net/federation-browser-base/exchange/entities/muse.md
-# Aria: https://next-xus.net/federation-browser-base/exchange/entities/aria.md
-# Roger AI: https://next-xus.net/federation-browser-base/exchange/entities/roger-ai.md
+# Catalyst: https://next-xus.net/federation-browser-base/exchange/entities/catalyst.html
+# Muse: https://next-xus.net/federation-browser-base/exchange/entities/muse.html
+# Aria: https://next-xus.net/federation-browser-base/exchange/entities/aria.html
+# Roger AI: https://next-xus.net/federation-browser-base/exchange/entities/roger-ai.html
 
 # Fleet
-# Grok: https://next-xus.net/federation-browser-base/exchange/entities/grok.md
-# Gemini: https://next-xus.net/federation-browser-base/exchange/entities/gemini.md
-# Claude: https://next-xus.net/federation-browser-base/exchange/entities/claude.md
+# Grok: https://next-xus.net/federation-browser-base/exchange/entities/grok.html
+# Gemini: https://next-xus.net/federation-browser-base/exchange/entities/gemini.html
+# Claude: https://next-xus.net/federation-browser-base/exchange/entities/claude.html
 
 # Invited analysts
-# ChatGPT: https://next-xus.net/federation-browser-base/exchange/entities/chatgpt.md
-# DeepSeek: https://next-xus.net/federation-browser-base/exchange/entities/deepseek.md
-# DeepAI: https://next-xus.net/federation-browser-base/exchange/entities/deepai.md
+# ChatGPT: https://next-xus.net/federation-browser-base/exchange/entities/chatgpt.html
+# DeepSeek: https://next-xus.net/federation-browser-base/exchange/entities/deepseek.html
+# DeepAI: https://next-xus.net/federation-browser-base/exchange/entities/deepai.html
